@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نظام إدارة النتائج ولجنة الرأفة</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-light">
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-sm border-0 rounded-4">
+          <div class="card-header bg-primary text-white text-center py-3 rounded-top-4">
+            <h3 class="mb-0">نظام إدارة النتائج الأكاديمية ولجنة الرأفة</h3>
+          </div>
+
+          <div class="card-body p-4">
+            <!-- صندوق رسائل الخطأ -->
+            <div id="errorBox" class="alert alert-danger d-none" role="alert"></div>
+
+            <!-- حقول إدخال بيانات الطالب -->
+            <div class="row g-3">
+              <div class="col-12">
+                <label for="studentName" class="form-label fw-bold">اسم الطالب</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  class="form-control"
+                  placeholder="أدخل اسم الطالب"
+                />
+              </div>
+
+              <div class="col-md-4">
+                <label for="subject1" class="form-label fw-bold">درجة المادة الأولى</label>
+                <input
+                  type="number"
+                  id="subject1"
+                  class="form-control"
+                  placeholder="0 - 100"
+                  min="0"
+                  max="100"
+                  step="any"
+                />
+              </div>
+
+              <div class="col-md-4">
+                <label for="subject2" class="form-label fw-bold">درجة المادة الثانية</label>
+                <input
+                  type="number"
+                  id="subject2"
+                  class="form-control"
+                  placeholder="0 - 100"
+                  min="0"
+                  max="100"
+                  step="any"
+                />
+              </div>
+
+              <div class="col-md-4">
+                <label for="subject3" class="form-label fw-bold">درجة المادة الثالثة</label>
+                <input
+                  type="number"
+                  id="subject3"
+                  class="form-control"
+                  placeholder="0 - 100"
+                  min="0"
+                  max="100"
+                  step="any"
+                />
+              </div>
+
+              <div class="col-12">
+                <label for="attendance" class="form-label fw-bold">نسبة الحضور (%)</label>
+                <input
+                  type="number"
+                  id="attendance"
+                  class="form-control"
+                  placeholder="0 - 100"
+                  min="0"
+                  max="100"
+                  step="any"
+                />
+              </div>
+            </div>
+
+            <!-- أزرار التحكم -->
+            <div class="d-flex flex-column flex-sm-row gap-2 mt-4">
+              <button type="button" id="addStudentBtn" class="btn btn-success flex-grow-1 fw-bold py-2">
+                + إضافة طالب
+              </button>
+              <button type="button" id="mercyBtn" class="btn btn-warning flex-grow-1 fw-bold py-2">
+                تفعيل لجنة الرأفة
+              </button>
+            </div>
+
+            <hr class="my-4" />
+
+            <!-- قائمة الطلاب -->
+            <div class="mb-4">
+              <h5 class="fw-bold text-secondary mb-3">قائمة الطلاب المسجلين</h5>
+              <div id="studentsListBox" class="list-group"></div>
+            </div>
+
+            <!-- تقرير لجنة الرأفة -->
+            <div>
+              <h5 class="fw-bold text-secondary mb-3">التقرير النهائي للجنة الرأفة</h5>
+              <div id="reportBox"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+body {
+    background-color: #f4f6f9;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.student-row {
+    background-color: #f8f9fa;
+    border-right: 4px solid #212529;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
